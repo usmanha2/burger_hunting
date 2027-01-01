@@ -1,0 +1,28 @@
+// This is a basic Flutter widget test.
+//
+// To perform an interaction with a widget in your test, use the WidgetTester
+// utility in the flutter_test package. For example, you can send tap and scroll
+// gestures. You can also use WidgetTester to find child widgets in the widget
+// tree, read text, and verify that the values of widget properties are correct.
+
+// ignore: deprecated_member_use
+import 'package:flutter/material.dart';
+import 'package:flutter_test/flutter_test.dart';
+
+import 'package:burger_hunting/screens/welcome_screen.dart';
+
+void main() {
+  testWidgets('Welcome screen renders branding and actions', (WidgetTester tester) async {
+    await tester.pumpWidget(
+      const MaterialApp(
+        home: WelcomeScreen(),
+      ),
+    );
+
+    expect(find.text("DON'T STARVE,"), findsOneWidget);
+    expect(find.text('HUNT BURGERS!'), findsOneWidget);
+    expect(find.text('LOG IN'), findsOneWidget);
+    expect(find.text('CREATE NEW ACCOUNT'), findsOneWidget);
+    expect(find.byType(Image), findsOneWidget);
+  });
+}

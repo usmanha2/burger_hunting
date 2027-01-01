@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "168419281421",
+    "project_id": "burgerhunting2005",
+    "storage_bucket": "burgerhunting2005.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:168419281421:android:a80cd6dbedc6988b8ba344",
+        "android_client_info": {
+          "package_name": "com.example.burger_hunting"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBDwC5gfgJkFncxNGB28q2tfJn6bSkyYQU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
